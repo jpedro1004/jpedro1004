@@ -47,7 +47,6 @@ No dia a dia trabalho com **React + TypeScript** na interface e com **Docker, Li
 <div align="center">
 
 <img height="165" src="https://streak-stats.demolab.com?user=jpedro1004&theme=tokyonight&hide_border=true&locale=pt_BR" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpedro1004&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
 
 </div>
 
