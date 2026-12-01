@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=180&section=header&text=Jo%C3%A3o%20Pedro%20Braga&fontSize=42&fontColor=1A1B27&fontAlignY=38&animation=fadeIn" alt="João Pedro Braga" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2496ED,100:3178C6&height=180&section=header&text=Jo%C3%A3o%20Pedro%20Braga&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="João Pedro Braga" />
 
 <div align="center">
 
@@ -54,4 +54,4 @@ const joaoPedro = {
   </p>
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,100:7AA2F7&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:2496ED&height=100&section=footer" alt="" />
