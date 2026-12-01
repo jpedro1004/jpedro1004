@@ -12,11 +12,11 @@
 
 ### 🚀 Sobre mim
 
-Sou cofundador de uma startup, onde cuido do **frontend e da infraestrutura** de uma plataforma SaaS multi-tenant de atendimento via WhatsApp: tickets, campanhas, fluxos conversacionais, chamadas de voz/vídeo e IA.
+Sou desenvolvedor focado em **frontend e infraestrutura**, construindo plataformas de atendimento e comunicação via WhatsApp que rodam em produção: tickets, campanhas, fluxos conversacionais, chamadas de voz/vídeo e IA.
 
 No dia a dia trabalho com **React + TypeScript** na interface e com **Docker, Linux e VPS** por trás dela: deploy, monitoramento, filas e tudo o que mantém o sistema de pé em produção. Também gosto de automatizar o que dá: bots, assistentes com IA e agentes que trabalham junto com o time de engenharia.
 
-- 🏢 Cofundador de startup: frontend + infra
+- 💻 Desenvolvedor Frontend & Infra, do layout ao servidor
 - 🤖 Construindo assistentes com IA no Telegram e automações com WhatsApp
 - 🌱 Aprofundando em arquitetura multi-tenant, observabilidade e agentes de IA
 
