@@ -1,10 +1,20 @@
-### Oi, eu sou o João Pedro 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=180&section=header&text=Jo%C3%A3o%20Pedro%20Braga&fontSize=42&fontColor=1A1B27&fontAlignY=38&animation=fadeIn" alt="João Pedro Braga" />
 
-Desenvolvedor **full stack** em Florianópolis. Construo plataformas de atendimento via WhatsApp que rodam em produção: do React na tela ao Node nas filas, e o Docker no servidor segurando tudo de pé.
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=Desenvolvedor+Full+Stack;Front+%E2%80%A2+Back+%E2%80%A2+Infra;Do+layout+ao+servidor+%F0%9F%9A%80;Automa%C3%A7%C3%A3o+%2B+IA+no+WhatsApp+e+Telegram" alt="Desenvolvedor Full Stack: front, back e infra" />
+
+Construo plataformas de atendimento via WhatsApp que rodam em produção:<br>
+do **React** na tela ao **Node** nas filas, com o **Docker** no servidor segurando tudo de pé.
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jpedro04/)
+![Florianópolis](https://img.shields.io/badge/-Florian%C3%B3polis%2C%20SC-1A1B27?style=flat-square&logo=googlemaps&logoColor=7AA2F7)
 
-<br>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,postgres,redis,docker,linux,cloudflare&theme=dark&perline=10" alt="TypeScript, React, Next.js, Tailwind, Node.js, PostgreSQL, Redis, Docker, Linux, Cloudflare" />
+
+</div>
+
+### 🧑‍💻 Sobre mim, em TypeScript
 
 ```typescript
 const joaoPedro = {
@@ -22,21 +32,26 @@ const joaoPedro = {
     "agentes de IA que trabalham junto com o time de engenharia",
   ],
   askMeAbout: ["arquitetura multi-tenant", "WhatsApp Cloud API", "deploy sem downtime"],
+  fuel: "☕",
 } as const;
 ```
 
-### No que eu trabalho
+### 🛠️ No que eu trabalho
 
-- 💬 **Plataforma SaaS de atendimento via WhatsApp**: multi-tenant, com tickets, campanhas, fluxos conversacionais, chamadas de voz/vídeo e IA
-- 🏛️ **Versão white-label on-premise** dessa plataforma, em produção para dezenas de clientes, incluindo órgãos públicos
-- 🧭 **Assistente com IA no Telegram**, multi-tenant e pensado como produto
-- 📍 **Ferramenta de prospecção** que varre o Google Maps e ranqueia empresas por oportunidade de presença digital
-- 📤 **Sistema web multi-sessão** para disparo de mensagens no WhatsApp
+| | Projeto | O que faz |
+|:-:|---|---|
+| 💬 | **Plataforma de atendimento** | SaaS multi-tenant via WhatsApp: tickets, campanhas, fluxos, chamadas de voz/vídeo e IA |
+| 🏛️ | **Versão white-label** | A mesma plataforma on-premise, em produção para dezenas de clientes, incluindo órgãos públicos |
+| 🧭 | **Assistente com IA** | Assistente no Telegram, multi-tenant e pensado como produto |
+| 📍 | **Prospecção** | Varre o Google Maps e ranqueia empresas por oportunidade de presença digital |
+| 📤 | **Disparo multi-sessão** | Sistema web para disparo de mensagens no WhatsApp |
 
 <details>
-  <summary>📊 Atividade no GitHub</summary>
+  <summary><b>📊 Atividade no GitHub</b></summary>
   <br>
   <p align="center">
     <img height="165" src="https://streak-stats.demolab.com?user=jpedro1004&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de jpedro1004 no GitHub" />
   </p>
 </details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,100:7AA2F7&height=100&section=footer" alt="" />
