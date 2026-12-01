@@ -17,7 +17,7 @@ Sou desenvolvedor **full stack**, atuando no **frontend, backend e infraestrutur
 No dia a dia trabalho com **React + TypeScript** na interface, **Node.js** nas APIs, filas e integrações, e **Docker, Linux e VPS** na infra: deploy, monitoramento e tudo o que mantém o sistema de pé em produção. Também gosto de automatizar o que dá: bots, assistentes com IA e agentes que trabalham junto com o time de engenharia.
 
 - 💻 Desenvolvedor Full Stack: front, back e infra, do layout ao servidor
-- 🤖 Construindo assistentes com IA no Telegram e automações com WhatsApp
+- 🤖 Construindo assistentes com IA no WhatsApp e Telegram, e automações no WhatsApp
 - 🌱 Aprofundando em arquitetura multi-tenant, observabilidade e agentes de IA
 
 ---
