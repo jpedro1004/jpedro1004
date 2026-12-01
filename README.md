@@ -10,7 +10,7 @@ do **React** na tela ao **Node** nas filas, com o **Docker** no servidor seguran
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jpedro04/)
 ![Florianópolis](https://img.shields.io/badge/-Florian%C3%B3polis%2C%20SC-1A1B27?style=flat-square&logo=googlemaps&logoColor=7AA2F7)
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,postgres,redis,docker,linux,cloudflare&theme=dark&perline=10" alt="TypeScript, React, Next.js, Tailwind, Node.js, PostgreSQL, Redis, Docker, Linux, Cloudflare" />
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,tailwind,vite,nodejs,express,java,postgres,redis,supabase,docker,linux,nginx,cloudflare,vercel,bash,git,github&theme=dark&perline=11" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js, Express, Java, PostgreSQL, Redis, Supabase, Docker, Linux, Nginx, Cloudflare, Vercel, Bash, Git, GitHub" />
 
 </div>
 
