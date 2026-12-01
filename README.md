@@ -3,7 +3,7 @@
 # 👨‍💻 João Pedro Braga
 
 <a href="https://github.com/jpedro1004">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Frontend+%2B+Infra;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Docker+%E2%80%A2+Linux+%E2%80%A2+VPS+em+produ%C3%A7%C3%A3o;Automa%C3%A7%C3%A3o+%2B+IA+no+dia+a+dia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack;Front+%E2%80%A2+Back+%E2%80%A2+Infra;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Docker+%E2%80%A2+Linux+%E2%80%A2+VPS+em+produ%C3%A7%C3%A3o;Automa%C3%A7%C3%A3o+%2B+IA+no+dia+a+dia" alt="Typing SVG" />
 </a>
 
 </div>
@@ -12,11 +12,11 @@
 
 ### 🚀 Sobre mim
 
-Sou desenvolvedor focado em **frontend e infraestrutura**, construindo plataformas de atendimento e comunicação via WhatsApp que rodam em produção: tickets, campanhas, fluxos conversacionais, chamadas de voz/vídeo e IA.
+Sou desenvolvedor **full stack**, atuando no **frontend, backend e infraestrutura**, construindo plataformas de atendimento e comunicação via WhatsApp que rodam em produção: tickets, campanhas, fluxos conversacionais, chamadas de voz/vídeo e IA.
 
-No dia a dia trabalho com **React + TypeScript** na interface e com **Docker, Linux e VPS** por trás dela: deploy, monitoramento, filas e tudo o que mantém o sistema de pé em produção. Também gosto de automatizar o que dá: bots, assistentes com IA e agentes que trabalham junto com o time de engenharia.
+No dia a dia trabalho com **React + TypeScript** na interface, **Node.js** nas APIs, filas e integrações, e **Docker, Linux e VPS** na infra: deploy, monitoramento, filas e tudo o que mantém o sistema de pé em produção. Também gosto de automatizar o que dá: bots, assistentes com IA e agentes que trabalham junto com o time de engenharia.
 
-- 💻 Desenvolvedor Frontend & Infra, do layout ao servidor
+- 💻 Desenvolvedor Full Stack: front, back e infra, do layout ao servidor
 - 🤖 Construindo assistentes com IA no Telegram e automações com WhatsApp
 - 🌱 Aprofundando em arquitetura multi-tenant, observabilidade e agentes de IA
 
